@@ -1522,7 +1522,7 @@
     '3. Build the image URL as ' + BASE + '<key>.webp',
     '4. Check that the URL answers 200 before using it. Some keys are folders, such as icons/items/food, and have no image.',
     '',
-    'Main folders: icons/items/ holds food, sweets, drinks, books, writing, flying, accessories, jewellery, pets, tools, toys, household, materials, coins, other, ingredients, plants, potions, gear (clothing), creator, spells, wands, beards, personas and cards. icons/herbs, icons/cauldron, icons/cards and icons/lobby hold larger artwork.',
+    'Main folders: icons/items/ holds food, sweets, drinks, books, writing, flying, accessories, jewellery, pets, tools, toys, household, materials, coins, other, ingredients, plants, potions, gear (clothing), creator, spells, wands, beards, personas, cards and idcard (identity card wallets). icons/herbs, icons/cauldron, icons/cards and icons/lobby hold larger artwork.',
     '',
     'Rules:',
     '- Never invent a path. If nothing fits, say so and suggest the closest match.',
